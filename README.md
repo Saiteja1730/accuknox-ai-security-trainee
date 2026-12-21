@@ -168,9 +168,15 @@ over the queries.
 
 ## 1. Self-rating on LLM, Deep Learning, AI, ML
 
-PENDING: Saiteja's own rating, one letter (A, B or C) for each of LLM, Deep
-Learning, AI and ML. This section is filled in from his answer before the
-submission goes out.
+A = can code independently, B = can code under supervision, C = have little or
+no understanding.
+
+| Area | Rating | What the rating rests on |
+| --- | --- | --- |
+| LLM | A | Built the policy assistant that answers from documents with section-level citations inside a LangGraph workflow, and the inference gateway that streams tokens from local models with a semantic cache and a router that explains every decision. |
+| Deep Learning | A | Built the retrieval pipeline on all-MiniLM-L6-v2 embeddings into Qdrant, trained and served the complexity classifier and the latency predictor the gateway routes on, and ran the quantization and optimization experiments on a quantized model. |
+| AI | A | Assembled whole systems rather than single models: retrieval, injection and PII guardrails, tool calls behind a confirmation step, and evaluation harnesses (a 114-question RAG benchmark and a 110-case adversarial suite) that gate the work in CI. |
+| ML | A | Trained the models that run inside the gateway (complexity classifier, latency predictor) and the churn model on SQL-built features in the analytics project, and measured each one instead of assuming it worked. |
 
 ## 2. Key architectural components of an LLM chatbot
 
