@@ -1,0 +1,16 @@
+{
+  "class": "B.Tech CSE 2023-2027, section A",
+  "exam": "Data Structures mid-term",
+  "students": [
+    {"name": "Ananya", "score": 88},
+    {"name": "Rahul", "score": 74},
+    {"name": "Meera", "score": 95},
+    {"name": "Vikram", "score": 61},
+    {"name": "Sneha", "score": 82},
+    {"name": "Arjun", "score": 69},
+    {"name": "Divya", "score": 91},
+    {"name": "Karthik", "score": 55},
+    {"name": "Priya", "score": 78},
+    {"name": "Rohit", "score": 84}
+  ]
+}
