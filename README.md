@@ -173,10 +173,10 @@ no understanding.
 
 | Area | Rating | What the rating rests on |
 | --- | --- | --- |
-| LLM | A | Built the policy assistant that answers from documents with section-level citations inside a LangGraph workflow, and the inference gateway that streams tokens from local models with a semantic cache and a router that explains every decision. |
-| Deep Learning | A | Built the retrieval pipeline on all-MiniLM-L6-v2 embeddings into Qdrant, trained and served the complexity classifier and the latency predictor the gateway routes on, and ran the quantization and optimization experiments on a quantized model. |
-| AI | A | Assembled whole systems rather than single models: retrieval, injection and PII guardrails, tool calls behind a confirmation step, and evaluation harnesses (a 114-question RAG benchmark and a 110-case adversarial suite) that gate the work in CI. |
-| ML | A | Trained the models that run inside the gateway (complexity classifier, latency predictor) and the churn model on SQL-built features in the analytics project, and measured each one instead of assuming it worked. |
+| LLM | B | I have built working LLM systems, the policy assistant that answers with section-level citations inside a LangGraph workflow and the gateway that streams tokens from local models with a semantic cache and a router. I can implement and extend that kind of system with guidance, not entirely on my own. |
+| Deep Learning | B | I have built a retrieval pipeline on all-MiniLM-L6-v2 embeddings into Qdrant and run the quantization and optimization experiments on a quantized model. I can do this work under supervision. |
+| AI | B | I have put together end-to-end AI systems with retrieval, injection and PII guardrails, tool calls behind a confirmation step and evaluation harnesses. I can build these with guidance. |
+| ML | B | I have trained the models inside the gateway (complexity classifier, latency predictor) and a churn model on SQL-built features, and measured each one. I can implement the pipeline with supervision. |
 
 ## 2. Key architectural components of an LLM chatbot
 
